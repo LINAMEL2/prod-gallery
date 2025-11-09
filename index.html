@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Galerie produits — 3 cartes</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrapper" id="app">
+    <header>
+      <div>
+        <div class="theme-toggle" role="toolbar" aria-label="Basculer thème">
+          <span id="themeLabel">Automatique</span>
+          <button id="toggleBtn" aria-pressed="false" title="Basculer thème (clair / sombre)">🌓</button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="grid" id="grid">
+
+        <!-- Carte 1 -->
+        <article class="card fade-in" tabindex="0" aria-labelledby="prod1title">
+          <div class="media">
+            <span class="badge">Nouveau</span>
+          </div>
+          <h3 id="prod1title">product</h3>
+          <div class="desc">description</div>
+          <div class="actions-row">
+            <div class="price">$$$</div>
+            <div class="actions">
+              <button class="btn">Ajouter</button>
+              <button class="outline">Détails</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Carte 2 -->
+        <article class="card fade-in" tabindex="0" aria-labelledby="prod2title" style="animation-delay:90ms">
+          <div class="media">
+            <span class="badge">Promo</span>
+          </div>
+          <h3 id="prod2title">product</h3>
+          <div class="desc">description</div>
+          <div class="actions-row">
+            <div class="price">$$$</div>
+            <div class="actions">
+              <button class="btn">Ajouter</button>
+              <button class="outline">Détails</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Carte 3 -->
+        <article class="card fade-in" tabindex="0" aria-labelledby="prod3title" style="animation-delay:180ms">
+          <div class="media"></div>
+          <h3 id="prod3title">product</h3>
+          <div class="desc">description</div>
+          <div class="actions-row">
+            <div class="price">$$$</div>
+            <div class="actions">
+              <button class="btn">Ajouter</button>
+              <button class="outline">Détails</button>
+            </div>
+          </div>
+        </article>
+
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
